@@ -2,7 +2,7 @@ export default function SectionLabel({
   children,
   align = "left",
 }: {
-  children: string;
+  children: React.ReactNode;
   align?: "left" | "center";
 }) {
   return (
